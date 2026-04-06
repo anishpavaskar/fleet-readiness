@@ -1,15 +1,15 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: hyperscaler-fleet-validator
+  name: fleet-readiness
   labels:
-    app: hyperscaler-fleet-validator
+    app: fleet-readiness
 spec:
   replicas: 1
   revisionHistoryLimit: 3
   selector:
     matchLabels:
-      app: hyperscaler-fleet-validator
+      app: fleet-readiness
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -18,7 +18,7 @@ spec:
   template:
     metadata:
       labels:
-        app: hyperscaler-fleet-validator
+        app: fleet-readiness
     spec:
       securityContext:
         seccompProfile:
@@ -26,14 +26,14 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
         - name: api
-          image: hyperscaler-fleet-validator:latest
+          image: fleet-readiness:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8000
               name: http
           envFrom:
             - configMapRef:
-                name: hyperscaler-fleet-validator-config
+                name: fleet-readiness-config
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true

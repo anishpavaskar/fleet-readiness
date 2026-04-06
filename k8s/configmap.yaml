@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: hyperscaler-fleet-validator-config
+  name: fleet-readiness-config
 data:
   LOG_LEVEL: "INFO"
-  SERVICE_NAME: "hyperscaler-fleet-validator"
+  SERVICE_NAME: "fleet-readiness"

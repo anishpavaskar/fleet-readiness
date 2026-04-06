@@ -23,10 +23,10 @@ permissions:
   contents: read
 
 env:
-  APP_NAME: hyperscaler-fleet-validator
+  APP_NAME: fleet-readiness
   K8S_NAMESPACE: fleet-readiness
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{ github.repository_owner }}/hyperscaler-fleet-validator
+  IMAGE_NAME: ${{ github.repository_owner }}/fleet-readiness
 
 jobs:
   deploy:

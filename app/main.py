@@ -21,7 +21,7 @@ from app.utils.metrics import (
 
 logger = configure_logging()
 
-APP_TITLE = "Hyperscaler Fleet Readiness Validator"
+APP_TITLE = "Fleet Readiness"
 APP_VERSION = "0.1.0"
 APP_DESCRIPTION = "Minimal post-provisioning validation gate for cluster rollouts."
 

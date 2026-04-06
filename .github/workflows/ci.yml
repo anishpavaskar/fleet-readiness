@@ -16,7 +16,7 @@ permissions:
 
 env:
   PYTHON_VERSION: "3.11"
-  IMAGE_NAME: hyperscaler-fleet-validator
+  IMAGE_NAME: fleet-readiness
 
 jobs:
   test:

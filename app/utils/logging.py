@@ -7,7 +7,7 @@ import logging
 import os
 from datetime import UTC, datetime
 
-DEFAULT_SERVICE_NAME = "hyperscaler-fleet-validator"
+DEFAULT_SERVICE_NAME = "fleet-readiness"
 
 
 class JsonFormatter(logging.Formatter):
@@ -53,7 +53,7 @@ class JsonFormatter(logging.Formatter):
 def configure_logging() -> logging.Logger:
     """Configure the application logger once and return it."""
 
-    logger = logging.getLogger("hyperscaler_fleet_validator")
+    logger = logging.getLogger("fleet_readiness")
     if logger.handlers:
         return logger
 

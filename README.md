@@ -1,4 +1,4 @@
-# Hyperscaler Fleet Readiness Validator
+# Fleet Readiness
 
 Small interview-demo service that simulates a post-provisioning validation gate for hyperscaler-style Kubernetes cluster rollouts.
 
@@ -151,7 +151,7 @@ These rules are deterministic, so the same request always returns the same resul
 ## Repo Structure
 
 ```text
-hyperscaler-fleet-validator/
+fleet-readiness/
   app/
     main.py
     models/
@@ -194,7 +194,7 @@ hyperscaler-fleet-validator/
 ## Run Locally
 
 ```bash
-cd hyperscaler-fleet-validator
+cd fleet-readiness
 python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -239,7 +239,7 @@ curl http://127.0.0.1:8000/metrics
 ## Run Tests
 
 ```bash
-cd hyperscaler-fleet-validator
+cd fleet-readiness
 source .venv/bin/activate
 pytest
 ```
@@ -247,9 +247,9 @@ pytest
 ## Build And Run Docker
 
 ```bash
-cd hyperscaler-fleet-validator
-docker build -t hyperscaler-fleet-validator .
-docker run --rm -p 8000:8000 hyperscaler-fleet-validator
+cd fleet-readiness
+docker build -t fleet-readiness .
+docker run --rm -p 8000:8000 fleet-readiness
 ```
 
 ## CI/CD Story

@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: hyperscaler-fleet-validator
+  name: fleet-readiness
   labels:
-    app: hyperscaler-fleet-validator
+    app: fleet-readiness
 spec:
   type: ClusterIP
   selector:
-    app: hyperscaler-fleet-validator
+    app: fleet-readiness
   ports:
     - name: http
       port: 80
